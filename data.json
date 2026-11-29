@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 04:44",
+  "updated_at": "2026-11-29 14:48",
   "total": 55,
   "campaigns": [
     {
@@ -16,19 +16,6 @@
       "id": 1
     },
     {
-      "title": "블랙 M/ 블랙 L/ 블랙 XL 중 택 1 [배송비 포함4,600원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1795679700052",
-      "image": "./data/campaign/thumb/thumb-988322183_mS0pdERs_EC8DB8_300x300.png",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 2
-    },
-    {
       "title": "PEEPS Essential Messenger Bag (BLACK)",
       "reward": "[36,900원 상당] 핍스 에센셜 메신저백 블랙 1개 제공",
       "platform": "아싸뷰",
@@ -39,7 +26,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 3
+      "id": 2
     },
     {
       "title": "PEEPS Dual Time Vintage Keyring",
@@ -52,7 +39,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 4
+      "id": 3
     },
     {
       "title": "[서울 마포구] 홍대 혼술바 우우",
@@ -65,7 +52,7 @@
       "review_type": "블로그",
       "applied": 2,
       "total": 10,
-      "id": 5
+      "id": 4
     },
     {
       "title": "[300,000원 상당] 화이트태닝 10회+전용로션",
@@ -78,7 +65,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 6
+      "id": 5
     },
     {
       "title": "[50,000원 상당] 오호바이오 고라니 멧돼지 퇴치 냄새없는 야생동물 기피제 오스탑퍼 200g",
@@ -91,7 +78,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 7
+      "id": 6
     },
     {
       "title": "PEEPS Standard Duffle Bag (BLACK/KHAKI)",
@@ -104,7 +91,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 8
+      "id": 7
     },
     {
       "title": "[5,000원 상당] 앤서나인틴 메이크업 픽서 / 100ml",
@@ -117,7 +104,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 9
+      "id": 8
     },
     {
       "title": "[5,000원 상당] 앤서나인틴 유자생기톤업 선크림 핑크 / 40ml / SPF50+ PA++++",
@@ -130,7 +117,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 10
+      "id": 9
     },
     {
       "title": "[5,000원 상당] 앤서나인틴 펩타이드 탄력 앰플 / 30ml",
@@ -143,7 +130,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 11
+      "id": 10
     },
     {
       "title": "[16,900원 상당] 핍스 에잇볼 럭키 키링 A형 1개 제공",
@@ -156,7 +143,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 12
+      "id": 11
     },
     {
       "title": "[5,000원 상당] 앤서나인틴 세라마이드 프렙 수분패드 1개",
@@ -169,7 +156,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 13
+      "id": 12
     },
     {
       "title": "스페인 PROFESIONAL COSMETICS의 전문가용 비건 산화염모제입니다. PPD 무첨가, 저암모니아 포뮬러로 아비시니안오일과 올리브오일 등을 함유하고 있습니다. 실리콘, 파라벤, 미네랄오일이 없습니다.",
@@ -182,7 +169,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 14
+      "id": 13
     },
     {
       "title": "(서초구/금천구 인근지역) 유아 수학 방문수업 체험 1회",
@@ -195,7 +182,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 15
+      "id": 14
     },
     {
       "title": "(서초구/금천구 인근지역) 유아 수학 방문수업 체험 1회",
@@ -208,7 +195,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 16
+      "id": 15
     },
     {
       "title": "트라세드 천연올인원 바디워시 500ml 2개 [배송비 포함29,800원]",
@@ -221,7 +208,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 17
+      "id": 16
     },
     {
       "title": "1.5g x 20개입 x 1개 [배송비 포함11,900원]",
@@ -234,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 18
+      "id": 17
     },
     {
       "title": "[배송비 포함 37000원] 선데이투먼데이 다이아몬드 스피큘 5000샷",
@@ -247,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 19
+      "id": 18
     },
     {
       "title": "3g x 30개 1박스 [배송비 포함19,800원]",
@@ -255,6 +242,19 @@
       "platform": "아싸뷰",
       "link": "https://assaview.co.kr/campaign.php?cp_id=1795736002107",
       "image": "./data/campaign/thumb/thumb-179573600217933339342040675526_5Nm1Z2yq_EC9691EBB0B0ECB694EBA788ED99981_300x300.jpg",
+      "deadline": "",
+      "location": "구매형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 19
+    },
+    {
+      "title": "10ml x 30개 1박스 [배송비 포함39,800원]",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1795735959508",
+      "image": "./data/campaign/thumb/thumb-179573595917933337781784507205177976283717790916271778496239177759605417693923042040675526_tr8AybQI_1768182784176757833417664675331765766165239041064_8L6r0EaN_3Q6A6788_300x300.jpg",
       "deadline": "",
       "location": "구매형",
       "review_type": "블로그",
