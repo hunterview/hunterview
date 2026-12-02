@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-01 08:11",
+  "updated_at": "2026-12-02 09:49",
   "total": 55,
   "campaigns": [
+    {
+      "title": "[32,000원 상당] 키니(KINY) 리브인뮤즈 손상모 케어 샴푸 500ml",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796092686350",
+      "image": "./data/campaign/thumb/thumb-2105857298_uEHgnG8z_Code_Generated_Image_1_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 1
+    },
     {
       "title": "[67,000원 상당] 옵션 무관",
       "reward": "",
@@ -13,7 +26,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 1
+      "id": 2
     },
     {
       "title": "가율온 헤어 리부트 펩타이드앰플 스타터 (회원가입 쿠폰 적용 구매) [배송비 포함 32,400원]",
@@ -26,27 +39,14 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 2
-    },
-    {
-      "title": "강아지 호흡기/기관지/피부 면역 유산균 | 비피온 퓨어 비피더스 이뮨",
-      "reward": "[60,000원 상당] 비피온 퓨어 비피더스 이뮨 / 1Box",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796022266116",
-      "image": "./data/campaign/thumb/thumb-2038661138_4ewaQXq1_E18489E185B3E1848FE185B3E18485E185B5E186ABE18489E185A3E186BA_2026-11-30_E1848BE185A9E18492E185AE_4.06.00_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
       "id": 3
     },
     {
-      "title": "[19,000원 상당] 사과케일주스10팩",
+      "title": "스피두 어플 사용",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796096828719",
-      "image": "./data/campaign/thumb/thumb-1889782408_2Rf9tAXb_12_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796195748187",
+      "image": "./data/campaign/thumb/thumb-17961957481780634620177813325617742420642041048499_frjwCyXE_E18489E185B3E1848FE185B3E18485E185B5E186ABE18489E185A3E186BA_2026-03-04_14.48.05_300x300.png",
       "deadline": "",
       "location": "배송형",
       "review_type": "블로그",
@@ -55,11 +55,11 @@
       "id": 4
     },
     {
-      "title": "[40,000원 상당] 소개팅 이용권 협찬",
+      "title": "[95,000원 상당] 영어 및 일본어 스터디 체험권(2주)",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796098848564",
-      "image": "./data/campaign/thumb/thumb-179609884817929764402109377191_XaCUOP7D_9EC9B94_7EC9DBC_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1795696866780",
+      "image": "./data/campaign/thumb/thumb-3553841752_Kw6S9jLi_study-new_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -68,24 +68,24 @@
       "id": 5
     },
     {
-      "title": "[인천 남동구] 인천 내린천추어탕",
-      "reward": "[35,000원 상당] 식사권",
+      "title": "가방 모양유지, 내부 오염방지, 깔끔한 수납정리를 도와주는 이너백 입니다.",
+      "reward": "[25,000원 상당] 이너백 1개",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1768201528",
-      "image": "./data/campaign/thumb/thumb-2009347559_KnRQe1Ud_20260112_160948_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796192955459",
+      "image": "./data/campaign/thumb/thumb-17961929551786498443177311290117640364142009698013_crefQXsU_EC8AA4ED94BCEB9494_EBA994EC9DB8_300x300.jpg",
       "deadline": "",
-      "location": "방문형",
+      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 6
     },
     {
-      "title": "[경기 성남시] 팔로 분당 평생교육원",
-      "reward": "[85,000원 상당] 스터디 체험권",
+      "title": "사진 잘 찍고 보정 잘하시는분, 시간약속 잘 지키시는분, 정성스럽게 내가게처럼 홍보해쥬실분",
+      "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796036075762",
-      "image": "./data/campaign/thumb/thumb-2105842973_0mKJG3zr_KakaoTalk_Photo_2026-10-11-16-10-31_020_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1780030711",
+      "image": "./data/campaign/thumb/thumb-3555481884_nd2eZVpa_IMG_4685_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -94,11 +94,11 @@
       "id": 7
     },
     {
-      "title": "[경기 하남시] 팔로 하남 평생교육원",
-      "reward": "스터디 2주권(4회)",
+      "title": "[47,000원 상당] 한돈떡갈비, 한우떡갈비, 흑마늘장아찌",
+      "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796037236939",
-      "image": "./data/campaign/thumb/thumb-2105842973_XV7kLDPZ_KakaoTalk_Photo_2026-11-30-20-25-16_002_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1772682174",
+      "image": "./data/campaign/thumb/thumb-2070919091_dmGkhM3w_KakaoTalk_20251208_145518704_12_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -107,11 +107,11 @@
       "id": 8
     },
     {
-      "title": "[80,000원 상당] 1회 피티 체험권(8만원 상당)-인바디,체형평가,운동을 통한 움직임 개선",
-      "reward": "",
+      "title": "[40,000원 상당] 스키 & 보드 장비 및 의류",
+      "reward": "리프트권은 참여하시는분이 구매 하셔야 합니다.",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1790916803",
-      "image": "./data/campaign/thumb/thumb-2009347559_TecBJOu1_20261002_135916_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796186518752",
+      "image": "./data/campaign/thumb/thumb-2943460113_THqwZ6Oc_EC8A88ED8DBCEBA7A8EBA7A4EC9EA5EC82ACECA784_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -120,11 +120,11 @@
       "id": 9
     },
     {
-      "title": "슈퍼인 강아지 고양이 온열 침대 USB 저전압 세탁가능 겨울 방석",
-      "reward": "50cm × 그레이 [배송비 포함 37,620원]",
+      "title": "바쿠불렛 링클케어 벨벳 크림 [배송비 포함 45,000원]",
+      "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796032648351",
-      "image": "./data/campaign/thumb/thumb-1737395253_6ylL2wUO_D01_white_1000_smooth_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796111318912",
+      "image": "./data/campaign/thumb/thumb-3731709063_MraTVtNf_55ff91f7549c6d9e4f1124bde99d3f90_300x300.png",
       "deadline": "",
       "location": "구매형",
       "review_type": "블로그",
@@ -133,11 +133,11 @@
       "id": 10
     },
     {
-      "title": "[300,000원 상당] 화이트태닝 10회+전용로션",
-      "reward": "당일취소 시 아싸뷰 패널티 부여 예정",
+      "title": "[12,000원 상당] 점심식사",
+      "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1791251823",
-      "image": "./data/campaign/thumb/thumb-17912518232039085906_Wl1mcKNY_1790817622022_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1794291712110",
+      "image": "./data/campaign/thumb/thumb-3695777082_pYwjk0IG_IMG_0809_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -146,37 +146,37 @@
       "id": 11
     },
     {
-      "title": "[37,000원 상당] 선데이투먼데이 다이아몬드 스피큘 5000샷 1.4g x 2ea",
+      "title": "5~13세 (유치부·초등) 자녀와 함께 방문 체험",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1795437543166",
-      "image": "./data/campaign/thumb/thumb-453077700_p9SyEZJF_file_00000000c518820bb16797c0d77f9195_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796178029885",
+      "image": "./data/campaign/thumb/thumb-2022609473_qWzBIgVR_IMG_8131_300x300.jpg",
       "deadline": "",
-      "location": "배송형",
+      "location": "방문형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 12
     },
     {
-      "title": "회색 90 x 45 cm [배송비 포함 28,040원]",
+      "title": "[70,000원 상당] [2인기준] 뷔페식사 이용권 (7만원 상당)",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796030325972",
-      "image": "./data/campaign/thumb/thumb-1737395253_V7DJjQz8_2_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796179225442",
+      "image": "./data/campaign/thumb/thumb-17961792252948625513_MasEhFHP_content_b35b46ccb15aa8e04174f0e7b7c66215_300x300.jpg",
       "deadline": "",
-      "location": "구매형",
+      "location": "방문형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 13
     },
     {
-      "title": "이 체험은 두 번 방문입니다. (1회차 검진 / 2회차 재활)",
+      "title": "[70,000원 상당] [2인기준] 뷔페식사 이용권 (7만원 상당)",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796024576226",
-      "image": "./data/campaign/thumb/thumb-17960245761794881279237967772_Ac1xwT57_E18483E185A2E18491E185AD_E18486E185A9E186A8E18492E185A5E18485E185B5_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796178776703",
+      "image": "./data/campaign/thumb/thumb-17961787762948625513_3z9Q5Kcw_content_b35b46ccb15aa8e04174f0e7b7c66215_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -185,50 +185,50 @@
       "id": 14
     },
     {
-      "title": "10개 [배송비 포함 27,640원]",
+      "title": "+4,500 P",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1764909467",
-      "image": "./data/campaign/thumb/thumb-176490946717564400201756439938175643855317370980142949901758_K5hDi68N_1-8dca6e5ae8abf35205c884521a752bcee6d384432abbf615f050d8009c2d_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1795409710531",
+      "image": "./data/campaign/thumb/thumb-179540971017950468821793924930179323252717925414191791332323179090899517885099373068221939_TenrDghU_EBA19CEAB3A0_300x300.png",
       "deadline": "",
-      "location": "구매형",
+      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 15
     },
     {
-      "title": "모리보 실버 화장품 파우치 대용량 여행용 메이크업 수납가방 스텐딩 세면도구 파우치",
-      "reward": "실버 L [배송비 포함 24,220원]",
+      "title": "가게 사장님 AI 페르소나 플랫폼 사용 후기",
+      "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796020130490",
-      "image": "./data/campaign/thumb/thumb-2041243213_sRPKtaBz_E5BEAEE4BFA1E59BBEE78987_20261130130605_25_94_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796173675599",
+      "image": "./data/campaign/thumb/thumb-2948655687_zDv0Ih4t_260918_EC9DB4EB94B0EAB088EAB28C_EBA19CEAB3A0_28129_300x300.png",
       "deadline": "",
-      "location": "구매형",
+      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 16
     },
     {
-      "title": "[130,000원 상당] 1박 제공(주말은 예약 상황에 따라 불가할 수 있습니다.)",
+      "title": "가게 사장님 AI 페르소나 플랫폼 사용 후기",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1791868859",
-      "image": "./data/campaign/thumb/thumb-179186885917913317942097658057_oazmw3IX_EB8BA4EC9AB4EBA19CEB939C_28229_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796166598118",
+      "image": "./data/campaign/thumb/thumb-2948655687_1qZpc6H5_260918_EC9DB4EB94B0EAB088EAB28C_EBA19CEAB3A0_28129_300x300.png",
       "deadline": "",
-      "location": "방문형",
+      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 17
     },
     {
-      "title": "[130,000원 상당] 1박 제공(주말은 예약 상황에 따라 불가할 수 있습니다.)",
-      "reward": "",
+      "title": "[서울 강서구] 이노야드 마곡나루",
+      "reward": "[80,000원 상당] 원고료",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1793682787934",
-      "image": "./data/campaign/thumb/thumb-17936827872097658057_oazmw3IX_EB8BA4EC9AB4EBA19CEB939C_28229_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1795055581647",
+      "image": "./data/campaign/thumb/thumb-17950555811794695874_v0P3kfpB_KakaoTalk_Photo_2026-09-28-09-25-31_005_300x300.png",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -237,11 +237,11 @@
       "id": 18
     },
     {
-      "title": "[10,000원 상당] 메이지 진한 초콜릿 말차 초코샌드 6매 / 메이지 타케노코노사토 니시오 말차 61g",
+      "title": "정석 스터디카페",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796022597091",
-      "image": "./data/campaign/thumb/thumb-2582579585_u1MqYyPa_EB8BA4EC9AB4EBA19CEB939C_282929_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796162547488",
+      "image": "./data/campaign/thumb/thumb-2039060920_FOy73pRk_KakaoTalk_20261202_071741311_13_300x300.jpg",
       "deadline": "",
       "location": "배송형",
       "review_type": "블로그",
@@ -250,11 +250,11 @@
       "id": 19
     },
     {
-      "title": "[20,000원 상당] 2시간 이용권(1~2인까지)+메뉴1개",
-      "reward": "",
+      "title": "[300,000원 상당] 여자 열펌 [ 허쉬펌 or 하이레이어드펌 ]",
+      "reward": "가슴선 이상 / 허쉬펌 / 하이레이어드펌 / 탈색머리x",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1795499307776",
-      "image": "./data/campaign/thumb/thumb-17954993071791271403832807032_S1dretvj_KakaoTalk_20251217_161506634_05_300x300.png",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1788361901",
+      "image": "./data/campaign/thumb/thumb-3698978397_0aceFE9s_IMG_6842_300x300.png",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -289,24 +289,24 @@
       "id": 22
     },
     {
-      "title": "기미패치 12개입 (1박스)",
+      "title": "오늘 마감",
       "reward": "",
       "platform": "파블로체험단",
       "link": "https://pavlovu.com/review_campaign.php?cp_id=1795740199",
-      "image": "",
+      "image": "./data/campaign/pvv3_20261127095743_5e185aa1b88e_640.webp",
       "deadline": "",
-      "location": "배송형",
+      "location": "방문형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 23
     },
     {
-      "title": "오늘 마감",
+      "title": "장비+의류+리프트 할인권",
       "reward": "",
       "platform": "파블로체험단",
       "link": "https://pavlovu.com/review_campaign.php?cp_id=1795690009",
-      "image": "./data/campaign/pvv3_20261126195844_24d49380e04a_640.webp",
+      "image": "",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -341,19 +341,6 @@
       "id": 26
     },
     {
-      "title": "오늘 마감",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795514655",
-      "image": "./data/campaign/pvv3_20261124191916_08cd4123b08c_640.webp",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 27
-    },
-    {
       "title": "염색, 펌 중 택1",
       "reward": "",
       "platform": "파블로체험단",
@@ -364,7 +351,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 28
+      "id": 27
     },
     {
       "title": "안산/시흥 · 맛집",
@@ -377,7 +364,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 29
+      "id": 28
     },
     {
       "title": "분O만강원 세종직영점",
@@ -390,7 +377,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 30
+      "id": 29
     },
     {
       "title": "성향활용 프로그램 코칭수업",
@@ -403,7 +390,33 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
+      "id": 30
+    },
+    {
+      "title": "서초/강남 · 서비스",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795142971",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "인스타",
+      "applied": 0,
+      "total": 10,
       "id": 31
+    },
+    {
+      "title": "서초/강남 · 서비스",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795139283",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 32
     },
     {
       "title": "5,000포인트",
@@ -416,7 +429,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 32
+      "id": 33
     },
     {
       "title": "제O글램핑 위고고 (부동산)",
@@ -429,7 +442,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 33
+      "id": 34
     },
     {
       "title": "5,000포인트",
@@ -442,7 +455,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 34
+      "id": 35
     },
     {
       "title": "용인/성남 · 맛집",
@@ -455,7 +468,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 35
+      "id": 36
     },
     {
       "title": "용인/성남 · 맛집",
@@ -468,7 +481,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 36
+      "id": 37
     },
     {
       "title": "용인/성남 · 맛집",
@@ -481,7 +494,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 37
+      "id": 38
     },
     {
       "title": "태O사랑 화정힐스테이트점",
@@ -494,7 +507,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 38
+      "id": 39
     },
     {
       "title": "고양/파주 · 서비스",
@@ -507,7 +520,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 39
+      "id": 40
     },
     {
       "title": "강서/양천 · 맛집",
@@ -520,7 +533,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 40
+      "id": 41
     },
     {
       "title": "강서/양천 · 맛집",
@@ -533,7 +546,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 41
+      "id": 42
     },
     {
       "title": "강서/양천 · 맛집",
@@ -546,7 +559,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 42
+      "id": 43
     },
     {
       "title": "강서/양천 · 맛집",
@@ -559,7 +572,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 43
+      "id": 44
     },
     {
       "title": "광주 · 뷰티",
@@ -569,19 +582,6 @@
       "image": "",
       "deadline": "",
       "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 44
-    },
-    {
-      "title": "젖산 마그네슘",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1794364583",
-      "image": "",
-      "deadline": "",
-      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
