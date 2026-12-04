@@ -1,267 +1,7 @@
 {
-  "updated_at": "2026-12-04 09:25",
-  "total": 55,
+  "updated_at": "2026-12-04 20:08",
+  "total": 34,
   "campaigns": [
-    {
-      "title": "[쿠폰이나 포인트 적용 없이 진행 필수] 더루틴 두피케어 샴푸 500ml [배송비 포함 23,650원]",
-      "reward": "[참여 전 필독] 구입 시 자부담 3,900원 발생합니다. / 쿠폰이나 포인트 적용 없이 진행 필수",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796092487823",
-      "image": "./data/campaign/thumb/thumb-2105857298_M8iKfzY1_20260819_KINY_ECB4ACEC988123633_1_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 1
-    },
-    {
-      "title": "[29,000원 상당] 더루틴 두피 케어 쿨링 샴푸 500ml",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796093225063",
-      "image": "./data/campaign/thumb/thumb-2105857298_uXxFrAYW_20260819_KINY_ECB4ACEC988123633_1_300x300.jpg",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 2
-    },
-    {
-      "title": "[32,000원 상당] 키니(KINY) 리브인뮤즈 손상모 케어 샴푸 500ml",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796092686350",
-      "image": "./data/campaign/thumb/thumb-2105857298_uEHgnG8z_Code_Generated_Image_1_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 3
-    },
-    {
-      "title": "[67,000원 상당] 옵션 무관",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796012910",
-      "image": "./data/campaign/thumb/thumb-99b18e649709d1c5_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 4
-    },
-    {
-      "title": "[★대여★] 구름놀이터 50일 100일 150일 200일 셀프촬영 소품 백일 홈스냅",
-      "reward": "[61,200원 상당] 구름놀이터 대여 세트 + 사진보정 2장",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1785336186",
-      "image": "./data/campaign/thumb/thumb-3555814966_lEnGt8ar_EAB7B8EB84A4ED8380EAB8B0_EB85B8ECB69CEC9DB4EBAFB8ECA780_1_300x300.jpg",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 5
-    },
-    {
-      "title": "[12원 상당] 여자열펌, 여자염색,남자컷+다운펌",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1785835045",
-      "image": "./data/campaign/thumb/thumb-1930759930_pL1ok4r7_EC82B4EBA1B1EB939CEBB984EBB984-45_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 6
-    },
-    {
-      "title": "이 체험은 두 번 방문입니다. (1회차 검진 / 2회차 재활)",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796350451146",
-      "image": "./data/campaign/thumb/thumb-179635045117960245761794881279237967772_Ac1xwT57_E18483E185A2E18491E185AD_E18486E185A9E186A8E18492E185A5E18485E185B5_300x300.png",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 7
-    },
-    {
-      "title": "[배송비 포함 37000원] 선데이투먼데이 다이아몬드 스피큘 5000샷",
-      "reward": "[37,000원 상당] 다이아몬드 스피큘 5000샷 1.4g x 2ea",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796348151652",
-      "image": "./data/campaign/thumb/thumb-17963481511795741053453077700_NXiGortM_file_00000000ff3c820bbc1b182c509666da_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 8
-    },
-    {
-      "title": "[30,000원 상당] 1:1 리터칭 증명사진",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1789712702",
-      "image": "./data/campaign/thumb/thumb-2084029453_BqGP4ndA_MNT_2360EC8898ECA095_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 9
-    },
-    {
-      "title": "[18,000원 상당] 버드데이트 뉴페이스 브라이트닝 마사지크림 50ml",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796345043746",
-      "image": "./data/campaign/thumb/thumb-179634504317938771532105691594_Q1w45rt0_EBB284EB939CEB8DB0EC9DB4ED8AB8_EBA788EC82ACECA780ED81ACEBA6BC_EC8DB8EB84A4EC9DBC3_1_300x300.jpg",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 10
-    },
-    {
-      "title": "샴페인1 + 일찍오면 뷔페 가능 + 칵테일",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1782686128",
-      "image": "./data/campaign/thumb/thumb-178268612817742739731764642869243979142_0AwtS89W_h1EC839DEC9DBCEC9E90EBA6AC_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 11
-    },
-    {
-      "title": "루틴백 바디워시 500ml [배송비 포함 36,000원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796286962230",
-      "image": "./data/campaign/thumb/thumb-3076973065_bmGlKeuA_KakaoTalk_20261203_174437635_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 12
-    },
-    {
-      "title": "쿠팡 리뷰 사진 10장 부탁드립니다.",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796297784605",
-      "image": "./data/campaign/thumb/thumb-179629778417944678921793158734179238230117918793681790565155178971559017882311661787209494178584056617823533731781661898178057126417792600861778477739177096010517588526582041171189_wdKn7uPM_EC8AA4EC8AA4_002_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 13
-    },
-    {
-      "title": "얼로제로 율무크림 어루러기 면포성여드름 팔 다리 얼굴 팔뚝 모공각화증 바디로션 [배송비 포함 14,900원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796288198",
-      "image": "./data/campaign/thumb/thumb-ac749e7620dcb44c_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 14
-    },
-    {
-      "title": "[121,000원 상당] 통증관리/산전마사지/산후마사지",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1795224381135",
-      "image": "./data/campaign/thumb/thumb-3740141269_P39XMU6e_EB85B8EB9E91EB8298EBB984_EBA6ACEBB7B0EB85B8ED8AB8_EC82ACECA784_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 15
-    },
-    {
-      "title": "반려견·반려묘 피드 또는 아이 키우는 분",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796285647492",
-      "image": "./data/campaign/thumb/thumb-179628564717962854803698968279_fm3hIOMi_EB9FB0EBA7A4ED8AB8__EBA994EC9DB8_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 16
-    },
-    {
-      "title": "반려견·반려묘 피드 또는 아이 키우는 분",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796285480817",
-      "image": "./data/campaign/thumb/thumb-17962854803698968279_fm3hIOMi_EB9FB0EBA7A4ED8AB8__EBA994EC9DB8_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
-      "title": "원오디오 A71 모니터링 헤드폰 오버이어 밀폐형 듀얼잭 DJ 유선 헤드셋 블랙",
-      "reward": "A71 BLACK [배송비 포함 55,000원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796197380295",
-      "image": "./data/campaign/thumb/thumb-3673076337_8Xu7iHUY_A71_thumb_1000_BK_coupangrocket_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 18
-    },
-    {
-      "title": "원오디오 A70 블루투스 밀폐형 모니터링 헤드폰 듀얼잭 유선 무선 헤드셋 블랙",
-      "reward": "A70 BLACK [배송비 포함 78,900원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796196963144",
-      "image": "./data/campaign/thumb/thumb-3673076337_hvLJrebM_A70_thumb_1000_BK_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 19
-    },
-    {
-      "title": "원오디오 PRO10 모니터링 헤드폰 오버이어 밀폐형 듀얼잭 유선 헤드셋 블랙",
-      "reward": "PRO10 BLACK [배송비 포함 44,000원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796196458589",
-      "image": "./data/campaign/thumb/thumb-3673076337_YNSolCxQ_PRO10_thumb_1000_BK_coupangrocket_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 20
-    },
     {
       "title": "5,000P",
       "reward": "",
@@ -273,7 +13,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 21
+      "id": 1
     },
     {
       "title": "5,000P",
@@ -286,7 +26,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 22
+      "id": 2
     },
     {
       "title": "5,000P",
@@ -299,7 +39,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 23
+      "id": 3
     },
     {
       "title": "장비+의류+리프트 할인권",
@@ -312,7 +52,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 24
+      "id": 4
     },
     {
       "title": "더O라임스터디코치",
@@ -325,7 +65,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 25
+      "id": 5
     },
     {
       "title": "5,000P",
@@ -338,7 +78,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 26
+      "id": 6
     },
     {
       "title": "염색, 펌 중 택1",
@@ -351,7 +91,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 27
+      "id": 7
     },
     {
       "title": "점심 특선 2인 제공",
@@ -364,7 +104,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 28
+      "id": 8
     },
     {
       "title": "분O만강원 세종직영점",
@@ -377,7 +117,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 29
+      "id": 9
     },
     {
       "title": "성향활용 프로그램 코칭수업",
@@ -390,7 +130,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 30
+      "id": 10
     },
     {
       "title": "서초/강남 · 서비스",
@@ -403,7 +143,7 @@
       "review_type": "인스타",
       "applied": 0,
       "total": 10,
-      "id": 31
+      "id": 11
     },
     {
       "title": "서초/강남 · 서비스",
@@ -416,7 +156,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 32
+      "id": 12
     },
     {
       "title": "다O셔틀주차장",
@@ -429,7 +169,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 33
+      "id": 13
     },
     {
       "title": "제O글램핑 위고고 (부동산)",
@@ -442,7 +182,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 34
+      "id": 14
     },
     {
       "title": "서O설렁탕 본점",
@@ -455,7 +195,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 35
+      "id": 15
     },
     {
       "title": "용인/성남 · 맛집",
@@ -468,7 +208,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 36
+      "id": 16
     },
     {
       "title": "용인/성남 · 맛집",
@@ -481,7 +221,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 37
+      "id": 17
     },
     {
       "title": "용인/성남 · 맛집",
@@ -494,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 38
+      "id": 18
     },
     {
       "title": "태O사랑 화정힐스테이트점",
@@ -507,7 +247,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 39
+      "id": 19
     },
     {
       "title": "고양/파주 · 서비스",
@@ -520,7 +260,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 40
+      "id": 20
     },
     {
       "title": "강서/양천 · 맛집",
@@ -533,7 +273,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 41
+      "id": 21
     },
     {
       "title": "강서/양천 · 맛집",
@@ -546,7 +286,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 42
+      "id": 22
     },
     {
       "title": "강서/양천 · 맛집",
@@ -559,7 +299,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 43
+      "id": 23
     },
     {
       "title": "강서/양천 · 맛집",
@@ -572,7 +312,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 44
+      "id": 24
     },
     {
       "title": "광주 · 뷰티",
@@ -585,20 +325,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 45
-    },
-    {
-      "title": "일산/덕양/파주",
-      "reward": "",
-      "platform": "포블로그",
-      "link": "https://4blog.net/list/all/local/ggbb/1san",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 46
+      "id": 25
     },
     {
       "title": "모단비즈센터",
@@ -611,7 +338,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 47
+      "id": 26
     },
     {
       "title": "🍽️ 맛집",
@@ -624,7 +351,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 48
+      "id": 27
     },
     {
       "title": "🛍️ 제품·서비스",
@@ -637,7 +364,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 49
+      "id": 28
     },
     {
       "title": "🎭 문화·스포츠",
@@ -650,7 +377,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 50
+      "id": 29
     },
     {
       "title": "📰 기자단",
@@ -663,7 +390,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 51
+      "id": 30
     },
     {
       "title": "📸 촬영단",
@@ -676,7 +403,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 52
+      "id": 31
     },
     {
       "title": "⏰ 마감임박",
@@ -689,7 +416,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 53
+      "id": 32
     },
     {
       "title": "✨ AI 추천픽",
@@ -702,7 +429,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 54
+      "id": 33
     },
     {
       "title": "⭐ 체험 후기",
@@ -715,7 +442,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 55
+      "id": 34
     }
   ]
 }
