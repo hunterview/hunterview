@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-05 05:21",
+  "updated_at": "2026-12-05 14:57",
   "total": 55,
   "campaigns": [
-    {
-      "title": "[쿠폰이나 포인트 적용 없이 진행 필수] 더루틴 두피케어 샴푸 500ml [배송비 포함 23,650원]",
-      "reward": "[참여 전 필독] 구입 시 자부담 3,900원 발생합니다. / 쿠폰이나 포인트 적용 없이 진행 필수",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796092487823",
-      "image": "./data/campaign/thumb/thumb-2105857298_M8iKfzY1_20260819_KINY_ECB4ACEC988123633_1_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 1
-    },
     {
       "title": "[29,000원 상당] 더루틴 두피 케어 쿨링 샴푸 500ml",
       "reward": "",
@@ -26,7 +13,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 2
+      "id": 1
     },
     {
       "title": "[32,000원 상당] 키니(KINY) 리브인뮤즈 손상모 케어 샴푸 500ml",
@@ -39,7 +26,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 3
+      "id": 2
     },
     {
       "title": "[67,000원 상당] 옵션 무관",
@@ -52,20 +39,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 4
-    },
-    {
-      "title": "무식이네 욕실 수도배관 동파방지 단열 테이프 보온재 10m x 5cm x 10mm",
-      "reward": "1개 [배송비 포함 5,900원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796369575260",
-      "image": "./data/campaign/thumb/thumb-1026259002_84gycMXv_EC8DB8_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 5
+      "id": 3
     },
     {
       "title": "[110,000원 상당] 1회 마사지권",
@@ -78,7 +52,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 6
+      "id": 4
     },
     {
       "title": "[경기 남양주시] 그램딜 창고형 무인매장",
@@ -91,7 +65,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 7
+      "id": 5
     },
     {
       "title": "[50,000원 상당] 의류제공",
@@ -104,7 +78,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 8
+      "id": 6
     },
     {
       "title": "[★대여★] 구름놀이터 50일 100일 150일 200일 셀프촬영 소품 백일 홈스냅",
@@ -117,7 +91,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 9
+      "id": 7
     },
     {
       "title": "[12원 상당] 여자열펌, 여자염색,남자컷+다운펌",
@@ -130,7 +104,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 10
+      "id": 8
     },
     {
       "title": "이 체험은 두 번 방문입니다. (1회차 검진 / 2회차 재활)",
@@ -143,7 +117,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 11
+      "id": 9
     },
     {
       "title": "[배송비 포함 37000원] 선데이투먼데이 다이아몬드 스피큘 5000샷",
@@ -156,7 +130,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 12
+      "id": 10
     },
     {
       "title": "[30,000원 상당] 1:1 리터칭 증명사진",
@@ -169,7 +143,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 13
+      "id": 11
     },
     {
       "title": "[18,000원 상당] 버드데이트 뉴페이스 브라이트닝 마사지크림 50ml",
@@ -182,7 +156,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 14
+      "id": 12
     },
     {
       "title": "샴페인1 + 일찍오면 뷔페 가능 + 칵테일",
@@ -195,7 +169,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 15
+      "id": 13
     },
     {
       "title": "루틴백 바디워시 500ml [배송비 포함 36,000원]",
@@ -208,7 +182,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 16
+      "id": 14
     },
     {
       "title": "쿠팡 리뷰 사진 10장 부탁드립니다.",
@@ -221,7 +195,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 17
+      "id": 15
     },
     {
       "title": "얼로제로 율무크림 어루러기 면포성여드름 팔 다리 얼굴 팔뚝 모공각화증 바디로션 [배송비 포함 14,900원]",
@@ -234,7 +208,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 18
+      "id": 16
     },
     {
       "title": "[121,000원 상당] 통증관리/산전마사지/산후마사지",
@@ -247,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 19
+      "id": 17
     },
     {
       "title": "반려견·반려묘 피드 또는 아이 키우는 분",
@@ -257,6 +231,32 @@
       "image": "./data/campaign/thumb/thumb-179628564717962854803698968279_fm3hIOMi_EB9FB0EBA7A4ED8AB8__EBA994EC9DB8_300x300.png",
       "deadline": "",
       "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 18
+    },
+    {
+      "title": "반려견·반려묘 피드 또는 아이 키우는 분",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796285480817",
+      "image": "./data/campaign/thumb/thumb-17962854803698968279_fm3hIOMi_EB9FB0EBA7A4ED8AB8__EBA994EC9DB8_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 19
+    },
+    {
+      "title": "원오디오 A71 모니터링 헤드폰 오버이어 밀폐형 듀얼잭 DJ 유선 헤드셋 블랙",
+      "reward": "A71 BLACK [배송비 포함 55,000원]",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796197380295",
+      "image": "./data/campaign/thumb/thumb-3673076337_8Xu7iHUY_A71_thumb_1000_BK_coupangrocket_300x300.jpg",
+      "deadline": "",
+      "location": "구매형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
