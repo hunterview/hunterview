@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-08 05:57",
-  "total": 54,
+  "updated_at": "2026-12-08 17:34",
+  "total": 55,
   "campaigns": [
+    {
+      "title": "프레쉬윈드 NY&JA 금속로고 니트 비니 방한모자",
+      "reward": "FREE · 그레이 [배송비 포함 10,870원]",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796640741",
+      "image": "./data/campaign/thumb/thumb-69ec8efc2030a275_300x300.png",
+      "deadline": "",
+      "location": "구매형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 1
+    },
     {
       "title": "모자나 비니 착용한 사진을 넣을 수 있는 분들만 지원 부탁드립니다.",
       "reward": "[29,000원 상당] 더루틴 두피 케어 샴푸 500ml",
@@ -13,7 +26,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 1
+      "id": 2
     },
     {
       "title": "[03_실내난방 두피 고민] 더루틴 두피 케어 샴푸 500ml",
@@ -26,7 +39,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 2
+      "id": 3
     },
     {
       "title": "[02_건조각질 고민] 더루틴 두피 케어 샴푸 500ml",
@@ -39,7 +52,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 3
+      "id": 4
     },
     {
       "title": "운동 후 사용하는 제품 컨셉을 잘 담으실 수 있는 분들만 지원 부탁드립니다.",
@@ -52,7 +65,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 4
+      "id": 5
     },
     {
       "title": "가율온 헤어 리부트 펩타이드앰플 스타터 [배송비 포함 32,400원]",
@@ -65,7 +78,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 5
+      "id": 6
     },
     {
       "title": "[29,000원 상당] 더루틴 두피 케어 쿨링 샴푸 500ml",
@@ -78,7 +91,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 6
+      "id": 7
     },
     {
       "title": "[32,000원 상당] 키니(KINY) 리브인뮤즈 손상모 케어 샴푸 500ml",
@@ -91,7 +104,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 7
+      "id": 8
     },
     {
       "title": "가율온 헤어 리부트 펩타이드앰플 스타터 (회원가입 쿠폰 적용 구매) [배송비 포함 32,400원]",
@@ -104,7 +117,137 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 8
+      "id": 9
+    },
+    {
+      "title": "[50,000원 상당] 안주 25,000원 + 버드와이저 5병 제공",
+      "reward": "30대~50대까지 다양한 연령대",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1794447265487",
+      "image": "./data/campaign/thumb/thumb-1794447265990463139_wJmeaRsQ_KakaoTalk_20261026_230631414_03_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 10
+    },
+    {
+      "title": "[70,000원 상당] [2인기준] 뷔페식사 이용권 (7만원 상당)",
+      "reward": "날짜: 12/12(토) 오전 11시까지 방문필요",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715578380",
+      "image": "./data/campaign/thumb/thumb-2948625513_OQK0kycR_content_b35b46ccb15aa8e04174f0e7b7c66215_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 11
+    },
+    {
+      "title": "3단계 (12~36개월) 수유 가능한 자녀가 있는 분",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715687808",
+      "image": "./data/campaign/thumb/thumb-17967156871795585205179437556917937690641793171621990981006_PaFxNC7B_KakaoTalk_20260826_111816341_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 12
+    },
+    {
+      "title": "+4,500 P",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796194671479",
+      "image": "./data/campaign/thumb/thumb-17961946711794811592974998627_NYExSs3i_KakaoTalk_20260902_131150603_07_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 13
+    },
+    {
+      "title": "3단계 (12~36개월) 수유 가능한 자녀가 있는 분",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715466620",
+      "image": "./data/campaign/thumb/thumb-1796715466990981006_VniaPO7T_KakaoTalk_20260826_111816341_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 14
+    },
+    {
+      "title": "[34,900원 상당] 세이프마마 임산부 안전벨트",
+      "reward": "여성만 참여 가능. 4~6개월 임산부 우선 선정",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715245378",
+      "image": "./data/campaign/thumb/thumb-1796715245990981006_eAGYugFr_KakaoTalk_20261116_094701537_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 15
+    },
+    {
+      "title": "방탄꼭지 걸프리쉬 베리브라 브리더블 글루",
+      "reward": "8.5cm 본품 1개",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715148710",
+      "image": "./data/campaign/thumb/thumb-17967151481795584956179496716417943746571793768984179317149517925736081791952081179136175017907392011790151871178952513617888338721788241714990987826_fOiDSFvG_EBB88CEBA6ACEB8D94EBB894_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 16
+    },
+    {
+      "title": "65mm 20매 본품 1개",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796715074139",
+      "image": "./data/campaign/thumb/thumb-179671507417955848322040675526_JahnFr20_EBB0A9ED8384EABCADECA780_EAB1B8ED9484EBA6ACEC89AC_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 17
+    },
+    {
+      "title": "[43,700원 상당] 오사닛 캔디 7.5g 3종 각 1개 (오리지날/캐모마일/엘더베리맛)",
+      "reward": "36개월 미만 자녀를 둔 부모님",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796714915202",
+      "image": "./data/campaign/thumb/thumb-179671491517955853641794375057990981006_KtAJ7Q6r_EC98A4EC82ACEB8B9BECBA94EB9494_EC8DB8EB84A4EC9DBC_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 18
+    },
+    {
+      "title": "크리스마스 선물 상자 벨벳 포장 박스 리본 트리 장식 인테리어 소품, 레드, 1개",
+      "reward": "그린 × 1개 [배송비 포함 12,780원]",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796712918",
+      "image": "./data/campaign/thumb/thumb-4f27fac329bdf0f2_300x300.png",
+      "deadline": "",
+      "location": "구매형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 19
     },
     {
       "title": "[65,000원 상당] 등순환,복부베이직,발관리,페이스베이직 중 택1",
@@ -114,149 +257,6 @@
       "image": "./data/campaign/thumb/thumb-1040112389_mTz2adte_Screenshot_20261208_140912_Samsung_Browser_300x300.jpg",
       "deadline": "",
       "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 9
-    },
-    {
-      "title": "셀프제작 돌잔치 성장동영상 돌영상 첫돌 아기 성장영상 당일완성 무료시안 [배송비 포함 15,000원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796705652",
-      "image": "./data/campaign/thumb/thumb-6983c57cff5a5b57_300x300.png",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 10
-    },
-    {
-      "title": "[100,000원 상당] 기능성 트레이닝 & AI 체형평가",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1791898385",
-      "image": "./data/campaign/thumb/thumb-17918983851791897715178066833417791840031768271772176214165117527237493739864141_ynx8GXTF_E18485E185B5E1848BE185A5E186AF_E1848BE185B5E18486E185B5E1848CE185B5.001_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 11
-    },
-    {
-      "title": "[33,000원 상당] 3:1 소그룹필라테스 1회",
-      "reward": "가이드라인 확인 필요",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1794895450763",
-      "image": "./data/campaign/thumb/thumb-17948954503695738690_sEBnd0RH_7_300x300.png",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 12
-    },
-    {
-      "title": "[충북 청주시] 박하연 타로스토리",
-      "reward": "[50,000원 상당] 타로 상담",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1795669368531",
-      "image": "./data/campaign/thumb/thumb-2040675526_9NCTLjIM_ED8380EBA19CEC8AA4ED86A0EBA6AC1_300x300.png",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 13
-    },
-    {
-      "title": "[300,000원 상당] 화이트태닝 10회+전용로션",
-      "reward": "당일취소 시 아싸뷰 패널티 부여 예정",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1791251823",
-      "image": "./data/campaign/thumb/thumb-17912518232039085906_Wl1mcKNY_1790817622022_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 14
-    },
-    {
-      "title": "[대구 서구] 온호정",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796694462733",
-      "image": "./data/campaign/thumb/thumb-3546904719_kAsXqup4_IMG_5509_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 15
-    },
-    {
-      "title": "쿼크브릭 더블락 캐리어벨트 밴딩 스트랩 러기지 밴드 수하물 표시",
-      "reward": "옐로우 [배송비 포함 9,800원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796693551122",
-      "image": "./data/campaign/thumb/thumb-17966935511796631966988160941_AyVW5XTD_EBA994EC9DB8_EC9890EBA19CEC9AB0_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 16
-    },
-    {
-      "title": "다마브로 대왕 롤빗 뿌리볼륨 드라이빗 53호",
-      "reward": "53호 × 1개 [배송비 포함 7,280원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796303205782",
-      "image": "./data/campaign/thumb/thumb-3716938639_euqLaoZC_20261203_220830_300x300.png",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
-      "title": "구매키워드 : 크리스마스 입체카드 / 제품명: 디심플 크리스마스 3D 입체카드 팝업 카드 편지지",
-      "reward": "one size × 혼합색상 × 1개 [배송비 포함 6,000원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796614692201",
-      "image": "./data/campaign/thumb/thumb-235275400_r5zaP4td_1_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 18
-    },
-    {
-      "title": "[20,000원 상당] 민티아 와이드 쿨, 민티아 드라이하드, 민티아 콜드스매시",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796632603501",
-      "image": "./data/campaign/thumb/thumb-17966326032582579585_T5CF7Qex_2125391f-9343-4619-8719-be56c03d40c1_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 19
-    },
-    {
-      "title": "[20,000원 상당] 민티아 와이드 쿨, 민티아 드라이하드, 민티아 콜드스매시",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796632194986",
-      "image": "./data/campaign/thumb/thumb-2582579585_T5CF7Qex_2125391f-9343-4619-8719-be56c03d40c1_300x300.png",
-      "deadline": "",
-      "location": "배송형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
@@ -588,6 +588,19 @@
       "id": 45
     },
     {
+      "title": "일산/덕양/파주",
+      "reward": "",
+      "platform": "포블로그",
+      "link": "https://4blog.net/list/all/local/ggbb/1san",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 46
+    },
+    {
       "title": "모단비즈센터",
       "reward": "",
       "platform": "모두의체험단",
@@ -598,7 +611,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 46
+      "id": 47
     },
     {
       "title": "🍽️ 맛집",
@@ -611,7 +624,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 47
+      "id": 48
     },
     {
       "title": "🛍️ 제품·서비스",
@@ -624,7 +637,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 48
+      "id": 49
     },
     {
       "title": "🎭 문화·스포츠",
@@ -637,7 +650,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 49
+      "id": 50
     },
     {
       "title": "📰 기자단",
@@ -650,7 +663,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 50
+      "id": 51
     },
     {
       "title": "📸 촬영단",
@@ -663,7 +676,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 51
+      "id": 52
     },
     {
       "title": "⏰ 마감임박",
@@ -676,7 +689,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 52
+      "id": 53
     },
     {
       "title": "✨ AI 추천픽",
@@ -689,7 +702,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 53
+      "id": 54
     },
     {
       "title": "⭐ 체험 후기",
@@ -702,7 +715,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 54
+      "id": 55
     }
   ]
 }
