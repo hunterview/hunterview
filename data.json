@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 10:39",
-  "total": 55,
+  "updated_at": "2026-12-16 20:38",
+  "total": 51,
   "campaigns": [
     {
       "title": "얼굴골격과 이미지까지 고려한 전직 메이크업 아티스트가 디자인 해주는 자연눈썹",
@@ -211,19 +211,6 @@
       "id": 16
     },
     {
-      "title": "인스타에서 본 맛집, 공유 한 번이면 내 지도에 자동 저장 — 맛집 지도 앱 '냠고'",
-      "reward": "[19,000원 상당] 앱 프로 이용권 제공",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1784120973",
-      "image": "./data/campaign/thumb/thumb-3667232773_vxS0s4Y1_ECB2B4ED9798EB8BA8EC8DB8EB84A4EC9DBC_4x3_1200x900_300x300.png",
-      "deadline": "",
-      "location": "배송형",
-      "review_type": "인스타",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
       "title": "물어뜯는 손톱, 습진 등 문제성 손 시술 불가",
       "reward": "",
       "platform": "아싸뷰",
@@ -234,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 18
+      "id": 17
     },
     {
       "title": "[36,000원 상당] 니코 퍼퓸 컬러 락 샴푸 800g",
@@ -247,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 19
+      "id": 18
     },
     {
       "title": "[20,000원 상당] 니코 퍼퓸 시그니처 트리트먼트 1500ml",
@@ -255,6 +242,19 @@
       "platform": "아싸뷰",
       "link": "https://assaview.co.kr/campaign.php?cp_id=1797404281204",
       "image": "./data/campaign/thumb/thumb-1893555139_OtyIhKHS_ECB2B4ED9798EB8BA85_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 19
+    },
+    {
+      "title": "[20,000원 상당] 니코 퍼퓸 시그니처 샴푸 1500g",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797403152184",
+      "image": "./data/campaign/thumb/thumb-1893555139_hlDF54wc_ECB2B4ED9798EB8BA84_300x300.jpg",
       "deadline": "",
       "location": "배송형",
       "review_type": "블로그",
@@ -614,20 +614,7 @@
       "id": 47
     },
     {
-      "title": "🍽️ 맛집",
-      "reward": "",
-      "platform": "모두의체험단",
-      "link": "https://www.modan.kr/campaigns?category=matzip",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 48
-    },
-    {
-      "title": "🛍️ 제품·서비스",
+      "title": "제품·서비스",
       "reward": "",
       "platform": "모두의체험단",
       "link": "https://www.modan.kr/campaigns?category=product",
@@ -637,10 +624,10 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 49
+      "id": 48
     },
     {
-      "title": "🎭 문화·스포츠",
+      "title": "문화·스포츠",
       "reward": "",
       "platform": "모두의체험단",
       "link": "https://www.modan.kr/campaigns?category=culture",
@@ -650,49 +637,10 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 50
+      "id": 49
     },
     {
-      "title": "📰 기자단",
-      "reward": "",
-      "platform": "모두의체험단",
-      "link": "https://www.modan.kr/campaigns?type=reporter",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 51
-    },
-    {
-      "title": "📸 촬영단",
-      "reward": "",
-      "platform": "모두의체험단",
-      "link": "https://www.modan.kr/campaigns?type=photo",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 52
-    },
-    {
-      "title": "⏰ 마감임박",
-      "reward": "",
-      "platform": "모두의체험단",
-      "link": "https://www.modan.kr/campaigns?sort=deadline",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 53
-    },
-    {
-      "title": "✨ AI 추천픽",
+      "title": "AI 추천픽",
       "reward": "",
       "platform": "모두의체험단",
       "link": "https://www.modan.kr/campaigns/recommended",
@@ -702,10 +650,10 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 54
+      "id": 50
     },
     {
-      "title": "⭐ 체험 후기",
+      "title": "체험 후기",
       "reward": "",
       "platform": "모두의체험단",
       "link": "https://www.modan.kr/reviews",
@@ -715,7 +663,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 55
+      "id": 51
     }
   ]
 }
