@@ -1,7 +1,72 @@
 {
-  "updated_at": "2026-12-19 20:44",
+  "updated_at": "2026-12-20 02:56",
   "total": 51,
   "campaigns": [
+    {
+      "title": "04년생~90년생 솔로만 참여 가능 / 예약제로 비용 선결제 후 반환 예정",
+      "reward": "[30,000원 상당] 와인파티 참가 티켓",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1742879348",
+      "image": "./data/campaign/thumb/thumb-2040675526_245rQxYj_i_e31f7d7b6c17_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 1
+    },
+    {
+      "title": "[서울 강남구] 하입 서울 라운지 (hype seoul)",
+      "reward": "[150,000원 상당] 바틀 제공",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1771568694",
+      "image": "./data/campaign/thumb/thumb-243979142_UTIzf1LD_KakaoTalk_20260220_143836978_300x300.png",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 2
+    },
+    {
+      "title": "샴페인1 + 일찍오면 뷔페 가능 + 칵테일",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1782686128",
+      "image": "./data/campaign/thumb/thumb-178268612817742739731764642869243979142_0AwtS89W_h1EC839DEC9DBCEC9E90EBA6AC_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 3
+    },
+    {
+      "title": "[200,000원 상당] 커트, 펌, 염색 택 1",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1784625548",
+      "image": "./data/campaign/thumb/thumb-2105849972_MQGn9rFx_KakaoTalk_Moim_5XDBbyYppf73INZxfLY0mqU77PF8tj_E18487E185A9E186A8E18489E185A1E18487E185A9E186AB_2_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 4
+    },
+    {
+      "title": "[300,000원 상당] 탈색 제외한 모든 시술 택1(염색, 클리닉, 커트)",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1791259785",
+      "image": "./data/campaign/thumb/thumb-2009255018_N9zrFKVR_AIDrawing_261005_54966c03-de76-4ea8-a2ec-2d02c0774b3d_0_MiriCanvas_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 5
+    },
     {
       "title": "원고료 제공 및 제작 쿠션 제공",
       "reward": "",
@@ -13,7 +78,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 1
+      "id": 6
     },
     {
       "title": "[40,000원 상당] 소개팅 이용권 협찬",
@@ -26,7 +91,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 2
+      "id": 7
     },
     {
       "title": "[40,000원 상당] 스키 & 보드 장비 및 의류",
@@ -39,7 +104,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 3
+      "id": 8
     },
     {
       "title": "[100,000원 상당] 영어회화 스터디 2주 참여",
@@ -52,7 +117,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 4
+      "id": 9
     },
     {
       "title": "[경기 남양주시] 그램딜 창고형 무인매장",
@@ -65,7 +130,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 5
+      "id": 10
     },
     {
       "title": "[49,000원 상당] 로테이션 소개팅 참여권",
@@ -78,7 +143,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 6
+      "id": 11
     },
     {
       "title": "로테이션 소개팅 참여권(식음료 제공)",
@@ -91,7 +156,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 7
+      "id": 12
     },
     {
       "title": "[서울 강남구] 퀸슈가링왁싱 강남 압구정점",
@@ -104,7 +169,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 8
+      "id": 13
     },
     {
       "title": "[100,000원 상당] PT 1회 & 헬스 1개월권 / 체험 10분 전 방문 필수",
@@ -117,7 +182,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 9
+      "id": 14
     },
     {
       "title": "[110,000원 상당] 테라노바 바디 슬리밍케어(복부, 등, 승모근 중 택1)",
@@ -130,7 +195,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 10
+      "id": 15
     },
     {
       "title": "[30,000원 상당] 케이팝 / 하우스 /소울/힙합 -> 모두 베이직 수준",
@@ -143,7 +208,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 11
+      "id": 16
     },
     {
       "title": "[30,000원 상당] 월요일 : 하우스 수업 / 화요일 : 소울댄스 수업 / 목요일 : 베이직 힙합 수업 /금요일 : 힙합 레벨2 수업-> 정규로 진행되고 있는 수업을 무료로 체험하실수 있습니다! 춤의 가장 기초가 되는 장르 들로써, 처음 추시는 분들에게도 좋은 경험이 되실거에요!",
@@ -156,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 12
+      "id": 17
     },
     {
       "title": "[인천 부평구] 인천(부평) 부천 로테이션 소개팅",
@@ -169,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 13
+      "id": 18
     },
     {
       "title": "[서울 중구] 토크블라썸",
@@ -182,7 +247,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 14
+      "id": 19
     },
     {
       "title": "사진 잘 찍고 보정 잘하시는분, 시간약속 잘 지키시는분, 정성스럽게 내가게처럼 홍보해쥬실분",
@@ -190,71 +255,6 @@
       "platform": "아싸뷰",
       "link": "https://assaview.co.kr/campaign.php?cp_id=1780030711",
       "image": "./data/campaign/thumb/thumb-3555481884_nd2eZVpa_IMG_4685_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 15
-    },
-    {
-      "title": "[경기 수원시] 수원 로테이션 소개팅",
-      "reward": "로테이션 소개팅 참여권(식음료 제공)",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1780397438",
-      "image": "./data/campaign/thumb/thumb-974997875_LmbIhR6u_KakaoTalk_20260708_171159557_02_300x300.png",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 16
-    },
-    {
-      "title": "내성발톱과 발톱무좀을 갖고계신 고객님이면 됩니다대리시술도 가능하세요! (부모님,조부모님)",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1780564106",
-      "image": "./data/campaign/thumb/thumb-33200720_uSngCJLk_IMG_5120_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
-      "title": "[경북 구미시] 타이어뱅크 구미중앙점",
-      "reward": "위치교환 공기압 밸런스 얼라이먼트",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1780619048",
-      "image": "./data/campaign/thumb/thumb-3743867142_9mXhYEJx_20260526_191556_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 18
-    },
-    {
-      "title": "[240,000원 상당] 1개월 회원권 및 장비",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1782184550",
-      "image": "./data/campaign/thumb/thumb-2944391473_3xb8A0cm_IMG_5535_28129_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 19
-    },
-    {
-      "title": "[240,000원 상당] 1개월 회원권 및 장비",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1782186672",
-      "image": "./data/campaign/thumb/thumb-2944391473_V2e9FLdH_SE-a649654b-82ef-4630-afaa-2d229ee3b2ff_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
