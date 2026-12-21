@@ -1,19 +1,136 @@
 {
-  "updated_at": "2026-12-21 03:16",
+  "updated_at": "2026-12-21 13:52",
   "total": 51,
   "campaigns": [
     {
-      "title": "힐링홈폴리스 브라질 그린 프로폴리스 스프레이 하치노다카라코리아 15ml, 1개 [배송비 포함 29,000원]",
+      "title": "스포데이 아미노온 1박스 (6개입)",
       "reward": "",
       "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797660071",
-      "image": "./data/campaign/thumb/thumb-63fa8e759ec97028_300x300.jpg",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797841304559",
+      "image": "./data/campaign/thumb/thumb-179784130417924795313667468860_4xgE0GzL_ai_EC839DEC84B1_2_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 1
+    },
+    {
+      "title": "포에시스 바디컨투어 팬티 [배송비 포함 67,000원]",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797830511",
+      "image": "./data/campaign/thumb/thumb-a69b074cdb6a897e_300x300.png",
       "deadline": "",
       "location": "구매형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 1
+      "id": 2
+    },
+    {
+      "title": "[53,000원 상당] 스위프트 이펙트 스팟 팩 듀오 - 1개 (★가이드 확인 필요★)",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796267775909",
+      "image": "./data/campaign/thumb/thumb-179626777517944453851790643958178877528117860031811782899546178030464817784804041773402151177181795517676693263696650062_QOyK97dL_spotpackduo_thumbnail_28129_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 3
+    },
+    {
+      "title": "[45,000원 상당] 포어 매트릭스 바이오 셀룰로오스 마스크 팩 - 1개 (★가이드 확인 필요★)",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796267788150",
+      "image": "./data/campaign/thumb/thumb-179626778817938587241790644699237489364_W4nz6PyD_BCM_thumbnail_1000_1000_260421_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 4
+    },
+    {
+      "title": "[45,000원 상당] 어센틱 엘릭서 쿨링 워시오프 팩 - 1개 (★가이드 확인 필요★)",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1796288613665",
+      "image": "./data/campaign/thumb/thumb-17962886132038669302_exmGgkME_EC8DB8EB84A4EC9DBC_ECBFA8EBA781ED8CA9_300x300.jpg",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 5
+    },
+    {
+      "title": "[18,000원 상당] 반상메뉴1+ 피자 3종 1개",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797835805607",
+      "image": "./data/campaign/thumb/thumb-1797835805_c9e67d5b_300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 6
+    },
+    {
+      "title": "+4,500 P",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797834196987",
+      "image": "./data/campaign/thumb/thumb-975030922_O2y9sjiB_cover_300x300.png",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 7
+    },
+    {
+      "title": "+13,500 P",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797829331290",
+      "image": "./data/campaign/thumb/thumb-2040675526_5wP3TfHm_EC8AA4ED81ACEBA6B0EC83B7_2026-12-21_164105_300x300.png",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 8
+    },
+    {
+      "title": "+13,500 P",
+      "reward": "",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797828867428",
+      "image": "./data/campaign/thumb/thumb-3731522402_U9Ilno64_images_300x300.png",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 9
+    },
+    {
+      "title": "[43,000원 상당] 해장국 식사권(25,000원) + 카페 음료 택2 , 젤라또 택2",
+      "reward": "식당과 카페 동시 이용후 포스팅에 함께 소개",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1797825625461",
+      "image": "./data/campaign/thumb/thumb-3547671053_yVIfPKvH_KakaoTalk_Photo_2026-12-21-13-04-47_05__300x300.jpg",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 10
     },
     {
       "title": "[120,000원 상당] 숏컷, 다운펌",
@@ -26,7 +143,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 2
+      "id": 11
     },
     {
       "title": "[165,000원 상당] 웨딩 리허설메이크업,피팅메이크업,데일리메이크업",
@@ -39,7 +156,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 3
+      "id": 12
     },
     {
       "title": "[88,000원 상당] 1:1 프라이빗 레슨 정가",
@@ -52,20 +169,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 4
-    },
-    {
-      "title": "키워드명 : 나사 석고보드용 나사 앙카 상품명 : 엘로브 나사 석고보드용 나사 앙카 자천공앙카 이지 석콕앙카(100개 묶음)",
-      "reward": "100개 1세트 [배송비 포함 8,500원]",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797163423438",
-      "image": "./data/campaign/thumb/thumb-2038259540_itqYAMk3_02-elove-main_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 5
+      "id": 13
     },
     {
       "title": "[충북 제천시] 퓨전중화요리루",
@@ -78,7 +182,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 6
+      "id": 14
     },
     {
       "title": "[23,000원 상당] 퐁도 프라임 클리어 아이폰 맥세이프 케이스",
@@ -91,7 +195,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 7
+      "id": 15
     },
     {
       "title": "[대구 중구] 교동골방",
@@ -104,7 +208,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 8
+      "id": 16
     },
     {
       "title": "[60,000원 상당] 안경 선글라스 체험권",
@@ -117,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 9
+      "id": 17
     },
     {
       "title": "안산 배달도시락 블로거 모집합니다 (안산거주자만 지원부탁드려요)",
@@ -130,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 10
+      "id": 18
     },
     {
       "title": "밝은색 상의 필수./ 메이크업필수/ 주말불가/ 리뷰작성 필수/ AI사진보정 및 컨설팅영상촬영 / 얼굴 공개 가능 블로그",
@@ -143,7 +247,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 11
+      "id": 19
     },
     {
       "title": "[70,000원 상당] 브라질리언 왁싱 및 케어",
@@ -151,110 +255,6 @@
       "platform": "아싸뷰",
       "link": "https://assaview.co.kr/campaign.php?cp_id=1735109969",
       "image": "./data/campaign/thumb/thumb-1785037612_VqMvSYag_IMG_5896_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 12
-    },
-    {
-      "title": "스트레인지 빌런 시그니처 섬유향수 100ml [배송비 포함 29,900원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797791194933",
-      "image": "./data/campaign/thumb/thumb-1925746589_Mkevx19t_1797791887995_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 13
-    },
-    {
-      "title": "[부산 해운대구] 씀모이가든 송정점",
-      "reward": "50,000원 금액권",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797030223260",
-      "image": "./data/campaign/thumb/thumb-1797030221_bed7cb08_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 14
-    },
-    {
-      "title": "(민무늬 상아색) 제외한 무늬, 색상 자유 / 대형(120*50) ★리폼이미지필요★ [배송비 포함 13,900원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797779812542",
-      "image": "./data/campaign/thumb/thumb-2040675526_cA3VhYaM_EAB080ECA3BDEC8AA4ED8BB0ECBBA4_300x300.jpg",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 15
-    },
-    {
-      "title": "[30,900원 상당] 2인 세트: 지중해식 웜 샐러드·프렌치 토스트·베이컨 크림 뇨끼 중 1택 + 아메리카노 L 2잔 또는 허브티 L 2잔 1개",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1797760473631",
-      "image": "./data/campaign/thumb/thumb-1797760473_c2ff8e53_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 16
-    },
-    {
-      "title": "04년생~90년생 솔로만 참여 가능 / 예약제로 비용 선결제 후 반환 예정",
-      "reward": "[30,000원 상당] 와인파티 참가 티켓",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1742879348",
-      "image": "./data/campaign/thumb/thumb-2040675526_245rQxYj_i_e31f7d7b6c17_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
-      "title": "[서울 강남구] 하입 서울 라운지 (hype seoul)",
-      "reward": "[150,000원 상당] 바틀 제공",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1771568694",
-      "image": "./data/campaign/thumb/thumb-243979142_UTIzf1LD_KakaoTalk_20260220_143836978_300x300.png",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 18
-    },
-    {
-      "title": "샴페인1 + 일찍오면 뷔페 가능 + 칵테일",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1782686128",
-      "image": "./data/campaign/thumb/thumb-178268612817742739731764642869243979142_0AwtS89W_h1EC839DEC9DBCEC9E90EBA6AC_300x300.jpg",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 19
-    },
-    {
-      "title": "[200,000원 상당] 커트, 펌, 염색 택 1",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1784625548",
-      "image": "./data/campaign/thumb/thumb-2105849972_MQGn9rFx_KakaoTalk_Moim_5XDBbyYppf73INZxfLY0mqU77PF8tj_E18487E185A9E186A8E18489E185A1E18487E185A9E186AB_2_300x300.jpg",
       "deadline": "",
       "location": "방문형",
       "review_type": "블로그",
@@ -367,6 +367,45 @@
       "id": 28
     },
     {
+      "title": "두피 영양 앰플 10ml 1개",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796806770",
+      "image": "",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 29
+    },
+    {
+      "title": "두피 영양 앰플 10ml 1개",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796806272",
+      "image": "",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 30
+    },
+    {
+      "title": "두피 영양 앰플 10ml 1개",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796803403",
+      "image": "",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 31
+    },
+    {
       "title": "30만원 상당 발톱 or 발각질",
       "reward": "30만원 상당",
       "platform": "파블로체험단",
@@ -377,7 +416,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 29
+      "id": 32
     },
     {
       "title": "과자집 만들기 세트",
@@ -390,7 +429,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 30
+      "id": 33
     },
     {
       "title": "초코스틱 만들기 세트",
@@ -403,7 +442,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 31
+      "id": 34
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -416,7 +455,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 32
+      "id": 35
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -429,7 +468,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 33
+      "id": 36
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -442,7 +481,7 @@
       "review_type": "인스타",
       "applied": 0,
       "total": 10,
-      "id": 34
+      "id": 37
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -455,7 +494,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 35
+      "id": 38
     },
     {
       "title": "전O리 해달봉매운탕 추어탕",
@@ -468,7 +507,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 36
+      "id": 39
     },
     {
       "title": "5,000P",
@@ -481,7 +520,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 37
+      "id": 40
     },
     {
       "title": "장비+의류+리프트 할인권",
@@ -494,7 +533,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 38
+      "id": 41
     },
     {
       "title": "장비+의류+리프트 할인권",
@@ -507,7 +546,7 @@
       "review_type": "인스타",
       "applied": 0,
       "total": 10,
-      "id": 39
+      "id": 42
     },
     {
       "title": "5,000P",
@@ -520,7 +559,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 40
+      "id": 43
     },
     {
       "title": "5,000P",
@@ -533,52 +572,13 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 41
-    },
-    {
-      "title": "5,000P",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796101827",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 42
-    },
-    {
-      "title": "장비+의류+리프트 할인권",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795690009",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 43
-    },
-    {
-      "title": "더O라임스터디코치",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795574347",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
       "id": 44
     },
     {
       "title": "5,000P",
       "reward": "",
       "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1795574214",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796101827",
       "image": "",
       "deadline": "",
       "location": "방문형",
