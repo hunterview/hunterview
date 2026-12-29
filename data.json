@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:16",
+  "updated_at": "2026-12-29 22:58",
   "total": 50,
   "campaigns": [
     {
@@ -211,19 +211,6 @@
       "id": 16
     },
     {
-      "title": "셀프제작 돌잔치 성장동영상 돌영상 첫돌 아기 성장영상 당일완성 무료시안 [배송비 포함 15,000원]",
-      "reward": "",
-      "platform": "아싸뷰",
-      "link": "https://assaview.co.kr/campaign.php?cp_id=1796705652",
-      "image": "./data/campaign/thumb/thumb-6983c57cff5a5b57_300x300.png",
-      "deadline": "",
-      "location": "구매형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 17
-    },
-    {
       "title": "앤서나인틴 유자생기톤업 선크림 핑크 / 40ml / SPF50+ PA++++ [배송비 포함 8,000원]",
       "reward": "",
       "platform": "아싸뷰",
@@ -234,7 +221,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 18
+      "id": 17
     },
     {
       "title": "[150,000원 상당] 엑소미어 임플란트솔루션 약60분",
@@ -247,7 +234,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 19
+      "id": 18
     },
     {
       "title": "[300,000원 상당] 화이트태닝 10회+전용로션",
@@ -260,46 +247,20 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 20
+      "id": 19
     },
     {
-      "title": "강서/양천/영등포 · 맛집",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1794442884",
-      "image": "",
+      "title": "코소카 통세탁 사계절 토퍼형 매트리스 커버 푹신한 밴딩형 스트라이프 토퍼 매트리스 커버",
+      "reward": "차콜그레이 SS(슈퍼싱글)120×200cm [배송비 포함 26,900원]",
+      "platform": "아싸뷰",
+      "link": "https://assaview.co.kr/campaign.php?cp_id=1798441896519",
+      "image": "./data/campaign/thumb/thumb-2281764510_COYJg64u_E4B8BBE59BBE_300x300.jpg",
       "deadline": "",
-      "location": "방문형",
-      "review_type": "숏폼",
-      "applied": 0,
-      "total": 10,
-      "id": 21
-    },
-    {
-      "title": "1.2만원 이용권",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1773709256",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "인스타",
-      "applied": 0,
-      "total": 10,
-      "id": 22
-    },
-    {
-      "title": "고양/파주/김포 · 맛집",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1768963325",
-      "image": "",
-      "deadline": "",
-      "location": "방문형",
+      "location": "구매형",
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 23
+      "id": 20
     },
     {
       "title": "고양/파주/김포 · 뷰티",
@@ -312,30 +273,69 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 24
+      "id": 21
     },
     {
-      "title": "두피 관리 중 택1",
+      "title": "셀토스 SP3 콘솔 쿠션",
       "reward": "",
       "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1785310521",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1792634806",
+      "image": "",
+      "deadline": "",
+      "location": "배송형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 22
+    },
+    {
+      "title": "A세트 (3.5만원 상당)",
+      "reward": "5만원 상당",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1792716532",
       "image": "",
       "deadline": "",
       "location": "방문형",
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 25
+      "id": 23
     },
     {
-      "title": "펌 or 크리닉 or 염색 중 택 1",
+      "title": "불편한 곳 교정 마사지 1회",
       "reward": "",
       "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1784684160",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1777426701",
       "image": "",
       "deadline": "",
       "location": "방문형",
-      "review_type": "숏폼",
+      "review_type": "인스타",
+      "applied": 0,
+      "total": 10,
+      "id": 24
+    },
+    {
+      "title": "1인 점사(10만원 상당)",
+      "reward": "10만원 상당",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1748309524",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
+      "applied": 0,
+      "total": 10,
+      "id": 25
+    },
+    {
+      "title": "강서/양천/영등포 · 맛집",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1794443005",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 26
@@ -445,19 +445,6 @@
       "id": 34
     },
     {
-      "title": "오늘 마감",
-      "reward": "",
-      "platform": "파블로체험단",
-      "link": "https://pavlovu.com/review_campaign.php?cp_id=1797310437",
-      "image": "./data/campaign/pvv3_20261215142106_dc9997316f74_640.webp",
-      "deadline": "",
-      "location": "방문형",
-      "review_type": "블로그",
-      "applied": 0,
-      "total": 10,
-      "id": 35
-    },
-    {
       "title": "빨O거짱구네 동탄점",
       "reward": "",
       "platform": "파블로체험단",
@@ -468,7 +455,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 36
+      "id": 35
     },
     {
       "title": "체형교정 or 전신관리",
@@ -481,7 +468,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 37
+      "id": 36
     },
     {
       "title": "마포/서대문/신촌 · 뷰티",
@@ -494,7 +481,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 38
+      "id": 37
     },
     {
       "title": "마포/서대문/신촌 · 뷰티",
@@ -507,7 +494,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 39
+      "id": 38
     },
     {
       "title": "30만원 상당 발톱 or 발각질",
@@ -520,7 +507,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 40
+      "id": 39
     },
     {
       "title": "과자집 만들기 세트",
@@ -533,7 +520,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 41
+      "id": 40
     },
     {
       "title": "초코스틱 만들기 세트",
@@ -546,7 +533,7 @@
       "review_type": "블로그",
       "applied": 0,
       "total": 10,
-      "id": 42
+      "id": 41
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -559,7 +546,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 43
+      "id": 42
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -572,7 +559,7 @@
       "review_type": "숏폼",
       "applied": 0,
       "total": 10,
-      "id": 44
+      "id": 43
     },
     {
       "title": "정O진칼국수보리밥송파점",
@@ -583,6 +570,19 @@
       "deadline": "",
       "location": "방문형",
       "review_type": "인스타",
+      "applied": 0,
+      "total": 10,
+      "id": 44
+    },
+    {
+      "title": "정O진칼국수보리밥송파점",
+      "reward": "",
+      "platform": "파블로체험단",
+      "link": "https://pavlovu.com/review_campaign.php?cp_id=1796641442",
+      "image": "",
+      "deadline": "",
+      "location": "방문형",
+      "review_type": "블로그",
       "applied": 0,
       "total": 10,
       "id": 45
